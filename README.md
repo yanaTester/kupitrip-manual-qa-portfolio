@@ -1,2 +1,32 @@
-# kupitrip-manual-qa-portfolio
-Manual QA portfolio based on testing documentation for a travel booking web application.
+# KupiTrip — Manual QA Portfolio
+
+## О проекте
+
+Репозиторий содержит тестовую документацию для публичной части веб-сайта [Купи Трип](https://kupitrip.online/). 
+
+Цель проекта — показать подход к анализу функциональности веб-приложения, подготовке чек-листов и проверке пользовательских сценариев.
+
+## Актуальность документации
+
+**Дата актуализации документации: 10 декабря 2026 года.**
+
+Чек-листы приведены в соответствие с доступной на эту дату информацией о продукте. 
+
+## Структура репозитория
+
+```text
+kupitrip-testing/
+├── README.md
+└── Test-Documentation/
+    ├── Flight-Booking.md
+    ├── Hotel-Booking.md
+    ├── User-Account.md
+    ├── Registration-Authorization.md
+    ├── Payments.md
+    ├── Partner-Program.md
+    └── Reviews-and-Blog.md
+```
+
+## Область тестирования
+
+В репозитории рассматриваются пользовательские сценарии веб-приложения. Административная панель и внутренние инструменты не входят в опубликованную документацию.
